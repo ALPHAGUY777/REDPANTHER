@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Red Panther $RPAN: Guardian memecoin launching Nov 25 on Pump.fun – Ward off rugs with aggressive AI trades.">
+    <title>Red Panther ($RPAN) - Guardian Against Hidden Threats</title>
+    <style>
+        body { margin: 0; padding: 0; font-family: 'Arial', sans-serif; background: linear-gradient(to bottom, #000000, #8B0000); color: #FFFFFF; text-align: center; overflow-x: hidden; animation: bgShift 10s ease-in-out infinite alternate; position: relative; }
+        @keyframes bgShift { 0% { background: linear-gradient(to bottom, #000000, #8B0000); } 100% { background: linear-gradient(to bottom, #330000, #CC0000); } }
+        .claw-scratches { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; opacity: 0.7; }
+        .scratch { position: absolute; background: linear-gradient(90deg, transparent, #FFFFFF, transparent); height: 2px; border-radius: 50%; animation: scratchSlash 3s ease-out infinite; }
+        .scratch:nth-child(1) { top: 20%; left: -20%; width: 40%; animation-delay: 0s; transform: rotate(-15deg); }
+        .scratch:nth-child(2) { top: 40%; right: -20%; width: 30%; animation-delay: 1s; transform: rotate(10deg); }
+        .scratch:nth-child(3) { bottom: 30%; left: -15%; width: 35%; animation-delay: 2s; transform: rotate(20deg); }
+        @keyframes scratchSlash { 0% { transform: translateX(0) translateY(0) scaleX(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(120%) translateY(-20px) scaleX(1.2); opacity: 0; } }
+        header { padding: 20px; background: rgba(0,0,0,0.8); animation: headerGlow 3s ease-in-out infinite alternate; position: relative; z-index: 5; }
+        @keyframes headerGlow { 0% { box-shadow: inset 0 0 20px rgba(255,0,0,0.3); } 100% { box-shadow: inset 0 0 40px rgba(255,0,0,0.6); } }
+        .logo { max-width: 300px; height: auto; border: 3px solid #FF0000; border-radius: 50%; box-shadow: 0 0 20px rgba(255,0,0,0.5); animation: logoRoar 4s ease-in-out infinite; position: relative; z-index: 5; }
+        @keyframes logoRoar { 0%,100% { transform: scale(1) rotate(0deg); } 25% { transform: scale(1.1) rotate(-2deg); } 75% { transform: scale(1.1) rotate(2deg); } }
+        .hero { padding: 50px 20px; position: relative; z-index: 5; }
+        .hero h1 { font-size: 3em; color: #FF0000; text-shadow: 2px 2px 4px #000; margin-bottom: 10px; animation: titleFlicker 1.5s infinite; }
+        @keyframes titleFlicker { 0%,100% { opacity: 1; text-shadow: 2px 2px 4px #000, 0 0 10px #FF0000; } 50% { opacity: 0.8; text-shadow: 2px 2px 4px #000, 0 0 30px #FF0000; } }
+        .countdown { font-size: 2.5em; font-weight: bold; margin: 20px 0; text-shadow: 3px 3px 6px #000; background: rgba(0,0,0,0.8); padding: 25px; border-radius: 20px; display: inline-block; border: 4px solid #FF0000; box-shadow: 0 0 30px rgba(255,0,0,1), inset 0 0 30px rgba(255,0,0,0.3); animation: intensePulse 1s infinite; position: relative; z-index: 5; overflow: hidden; }
+        .countdown::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: linear-gradient(45deg, transparent, rgba(255,0,0,0.5), transparent); transform: rotate(45deg); animation: intenseShine 1.5s infinite; }
+        .countdown::after { content: '🔥'; position: absolute; top: 10px; right: 10px; font-size: 1.5em; animation: fireFloat 2s ease-in-out infinite; }
+        @keyframes intensePulse { 0% { box-shadow: 0 0 30px rgba(255,0,0,1), inset 0 0 30px rgba(255,0,0,0.3); transform: scale(1) rotate(0deg); } 25% { box-shadow: 0 0 50px rgba(255,0,0,1.2), inset 0 0 50px rgba(255,0,0,0.5); transform: scale(1.08) rotate(-1deg); } 50% { box-shadow: 0 0 70px rgba(255,0,0,1.5), inset 0 0 70px rgba(255,0,0,0.7); transform: scale(1.15) rotate(1deg); } 75% { box-shadow: 0 0 50px rgba(255,0,0,1.2), inset 0 0 50px rgba(255,0,0,0.5); transform: scale(1.08) rotate(-1deg); } 100% { box-shadow: 0 0 30px rgba(255,0,0,1), inset 0 0 30px rgba(255,0,0,0.3); transform: scale(1) rotate(0deg); } }
+        @keyframes intenseShine { 0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); opacity: 0; } 50% { opacity: 1; } 100% { transform: translateX(100%) translateY(100%) rotate(45deg); opacity: 0; } }
+        @keyframes fireFloat { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+        .countdown.low-time { animation: violentShake 0.3s infinite, intensePulse 0.8s infinite; color: #FF0000; background: rgba(139,0,0,1); border-color: #FFFFFF; }
+        @keyframes violentShake { 0%,100% { transform: translateX(0) rotate(0deg); } 10%,30%,50%,70%,90% { transform: translateX(-8px) rotate(-2deg); } 20%,40%,60%,80% { transform: translateX(8px) rotate(2deg); } }
+        .description { max-width: 800px; margin: 0 auto; font-size: 1.2em; line-height: 1.6; padding: 20px; background: rgba(139,0,0,0.3); border-radius: 10px; border: 1px solid #FF0000; animation: descFade 4s ease-in-out infinite alternate; position: relative; z-index: 5; }
+        @keyframes descFade { 0% { opacity: 0.8; } 100% { opacity: 1; } }
+        .liquidity { font-weight: bold; color: #FF0000; font-size: 1.5em; margin: 20px 0; animation: liquidityGlow 2s ease-in-out infinite alternate; }
+        @keyframes liquidityGlow { 0% { text-shadow: 0 0 5px #FF0000; } 100% { text-shadow: 0 0 15px #FF0000, 0 0 25px #FF0000; } }
+        footer { padding: 20px; background: rgba(0,0,0,0.8); font-size: 0.9em; position: relative; z-index: 5; }
+        a { color: #FF0000; text-decoration: none; transition: color 0.3s, text-shadow 0.3s; }
+        a:hover { color: #FFFFFF; text-shadow: 0 0 10px #FF0000; }
+        audio { display: none; }
+    </style>
+</head>
+<body>
+    <div class="claw-scratches">
+        <div class="scratch"></div><div class="scratch"></div><div class="scratch"></div>
+    </div>
+    <header>
+        <img src="https://pngimg.com/uploads/black_panther/black_panther_PNG28.png" alt="Red Panther Logo - Fierce Black Panther with Red Accents" class="logo">
+    </header>
+    <section class="hero">
+        <h1>Red Panther ($RPAN)</h1>
+        <p>The Fierce Guardian of the Crypto Wilds</p>
+        <div id="countdown" class="countdown">Launch in: Calculating...</div>
+    </section>
+    <section class="description">
+        <p>In the shadowed underbelly of the blockchain, where hidden threats lurk—rug pulls, market manipulations, and unseen predators waiting to strike—rises <strong>Red Panther ($RPAN)</strong>, a revolutionary memecoin forged in the fires of resilience and raw defiance. Launching November 25th at a bold $50M market cap on Pump.fun, Red Panther isn't just a token; it's a primal force, a digital totem embodying the unyielding spirit of the guardian beast.</p>
+        <div class="liquidity">Liquidity will remain boosted and circulating—ensuring a stable, predatory hunt for gains without the traps of illiquidity.</div>
+        <p>The Red Panther draws from ancient archetypes of the panther—a sleek, stealthy predator of the night—infused with the visceral intensity of crimson red. It symbolizes the <strong>guardian against hidden threats</strong>, a vigilant warder that prowls the edges of chaos to expose and eviscerate evil before it can pounce. Warding off evil in DeFi, with eyes that pierce the veil and claws sharpened by vigilance.</p>
+        <p>Born from blood and heartache: The crimson hue is a tribute to turning self-inflicted wounds into unbreakable armor—the bleed of love's betrayals. Join the Red Pride on Telegram for aggressive AI trades and community raids.</p>
+        <p><a href="https://t.me/RedPantherBot" target="_blank">Join Telegram Bot</a> | <a href="https://pump.fun/redpanther" target="_blank">Launch on Pump.fun</a></p>
+    </section>
+    <footer>
+        <p>&copy; 2025 Red Panther. Guard. Hunt. Conquer. #RedPantherRising</p>
+    </footer>
+    <audio id="pantherRoar" preload="auto">
+        <source src="https://instrumentalfx.co/wp-content/uploads/11/Black-Panther-Roar-Free-Sound-Effect.mp3" type="audio/mpeg">
+    </audio>
+    <script>
+        const launchDate = new Date("2025-11-25T00:00:00Z").getTime();
+        const roarAudio = document.getElementById('pantherRoar');
+        let hasRoared = false;
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = launchDate - now;
+            const countdownEl = document.getElementById("countdown");
+            if (distance < 0) {
+                countdownEl.innerHTML = "🚀💥 LAUNCH DAY! THE PANTHER ROARS – HUNT THE CHAOS NOW! 💥🚀";
+                countdownEl.classList.add("low-time");
+                if (!hasRoared) { roarAudio.play().catch(e => console.log('Autoplay prevented:', e)); hasRoared = true; }
+                return;
+            }
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            let timeStr = `⚡ LAUNCH IN: ${days}d ${hours}h ${minutes}m ${seconds}s ⚡`;
+            let wasLow = countdownEl.classList.contains('low-time');
+            if (days < 1) {
+                timeStr = `🔥 FINAL HOURS: ${hours}h ${minutes}m ${seconds}s 🔥`;
+                if (hours < 1) {
+                    timeStr = `💥 COUNTDOWN: ${minutes}m ${seconds}s 💥`;
+                    countdownEl.classList.add("low-time");
+                    if (!hasRoared && !wasLow) { roarAudio.play().catch(e => console.log('Autoplay prevented:', e)); hasRoared = true; }
+                } else { countdownEl.classList.remove('low-time'); }
+            } else { countdownEl.classList.remove('low-time'); }
+            countdownEl.innerHTML = timeStr;
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        document.addEventListener('click', function() { if (!hasRoared && document.getElementById("countdown").classList.contains('low-time')) { roarAudio.play().catch(e => console.log('Play failed:', e)); hasRoared = true; } }, { once: true });
+    </script>
+</body>
+</html>
